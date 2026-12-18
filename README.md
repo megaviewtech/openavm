@@ -40,7 +40,7 @@ This project provides a complete car surround view and rear view camera solution
 
 ### 🧰 1. Clone Repository
 
-git clone https://github.com/megaviewtech/car_avm_rvc.git
+git clone https://github.com/megaviewtech/openavm.git
 cd car_avm_rvc
 
 
